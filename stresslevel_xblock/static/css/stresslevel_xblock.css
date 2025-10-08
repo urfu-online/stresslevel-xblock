@@ -1,0 +1,9 @@
+/* CSS for StresslevelXblock */
+
+.stresslevel_xblock_block .count {
+    font-weight: bold;
+}
+
+.stresslevel_xblock_block p {
+    cursor: pointer;
+}
